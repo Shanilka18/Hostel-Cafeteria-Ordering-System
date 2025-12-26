@@ -75,7 +75,7 @@ function AddDepartment() {
               placeholder="Description"
             />
           </div>
-          <button type="submit">Add Departments</button>
+          <button type="submit">Add Department</button>
         </form>
       </div>
     </div>
